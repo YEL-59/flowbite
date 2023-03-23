@@ -10,3 +10,4 @@ static/*.map
 yarn-error.log.DS_Store
 /.idea
 .hugo_build.lock
+config.bat
